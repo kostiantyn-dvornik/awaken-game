@@ -7,6 +7,14 @@ running in the Unreal Speccy emulator.
 
 > The game was never completed: expect rough edges and unfinished parts.
 
+**A short history.** In the late 1990s Rage Technologies released an Awaken demo that
+amazed the Spectrum scene: an Elite-style game with graphics beyond Elite's, and
+promises that would have made it a cult classic. The full game never came out. Years
+later its sources became public; Lamurik and his team compiled the station part from them
+and published it in the electronic magazine **ZX Time** (issue 15) with the article
+*Awaken second breez*. This recovery starts from the same six source disks and joins the
+station, space flight and planet surfaces into one game.
+
 ## Download and play
 
 1. Download the latest **`Awaken-Windows-N.zip`** from
