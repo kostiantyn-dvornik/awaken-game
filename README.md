@@ -93,6 +93,51 @@ same objects are brick blocks that give ore. Wood and ore fill your hold and sel
 station. Some lifeless planets keep an ancient pyramid: drive up to it to find an
 artifact worth 500 credits.
 
+## Xbox controller
+
+An Xbox (XInput) controller works out of the box: connect it before or while the game
+runs; it acts while the game window is active. Its buttons are tied to game actions, so
+they keep working after you reassign keys.
+
+**Station and ship system**
+
+| Control | Action |
+| --- | --- |
+| Left stick / D-pad | Move the cursor |
+| **A** | Select |
+| **B** | Back / close the window |
+| **RB** | Scroll lists |
+| **Start** | Launch (at a station) / back to flight (in the ship system) |
+
+**Flight**
+
+| Control | Action |
+| --- | --- |
+| Left stick | Pitch (pull back to climb) and turn |
+| Right stick left / right | Roll |
+| **RT** | Laser |
+| **RB** / **LB** | Throttle / brake |
+| **LT** | Boost |
+| **A** | Analysis of the object ahead |
+| **B** | Power ray on / off |
+| **X** | Lock a missile target / clear the lock |
+| **Y** | Hyperspace jump |
+| D-pad up | Fire a missile |
+| D-pad right | Anti-missile system |
+| D-pad down | Switch the view |
+| Left stick click / right stick click | Drop cargo / drop a mine |
+| **Start** | Ship system |
+
+**Planet surface**
+
+| Control | Action |
+| --- | --- |
+| Left stick left / right | Turn |
+| **RB** / **LB** | Speed up / slow down and reverse |
+| **RT** | Laser |
+| D-pad | Look up, down, left, right |
+| **Y** | Lift off |
+
 ## Where to go
 
 - The **Solar System** and eleven real neighbouring stars — Alpha Centauri, Barnard's
