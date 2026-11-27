@@ -10,9 +10,9 @@ running in the Unreal Speccy emulator.
 **A short history.** In the late 1990s Rage Technologies released an Awaken demo that
 amazed the Spectrum scene: an Elite-style game with graphics beyond Elite's, and
 promises that would have made it a cult classic. The full game never came out. Years
-later its sources became public; Lamurik and a team compiled the station part from them
-and published it in the electronic magazine **ZX Time** (issue 15) with the article
-*Awaken second breez*. This recovery starts from the same six source disks and joins the
+later its sources became public; the team **KCS (Karlo Computer Software)** compiled the
+station part from them and published it in the electronic magazine **ZX Time** (issue 15)
+with Lamurik's article *Awaken second breez*. This recovery starts from the same six source disks and joins the
 station, space flight and planet surfaces into one game.
 
 ## Download and play
