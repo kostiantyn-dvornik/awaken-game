@@ -5,6 +5,8 @@ space stations, fly and fight in 3D, jump between real neighbouring stars and la
 planets. The original game was never finished; this is a recovered, playable version
 running in the Unreal Speccy emulator.
 
+https://www.youtube.com/watch?v=TURDB1ZeUjw
+
 > The game was never completed: expect rough edges and unfinished parts.
 
 **A short history.** In the late 1990s Rage Technologies released an Awaken demo that
